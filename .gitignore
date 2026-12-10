@@ -1,0 +1,12 @@
+# Secrets: each machine/server keeps its own copy
+includes/config.php
+
+# User-uploaded pet and profile photos
+uploads/pets/*
+!uploads/pets/.gitkeep
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+config.php

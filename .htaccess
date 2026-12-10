@@ -1,0 +1,10 @@
+# Short QR links:  /p/<token>  ->  p.php?t=<token>   (only used if USE_PRETTY_URLS is true in config.php)
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^p/([A-Za-z0-9]+)/?$ p.php?t=$1 [L,QSA]
+</IfModule>
+
+# config.php and db.php are only loaded by other PHP files, never opened from the browser
+<FilesMatch "^(config|db)\.php$">
+  Require all denied
+</FilesMatch>
